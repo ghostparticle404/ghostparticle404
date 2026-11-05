@@ -393,6 +393,14 @@ AI-assisted legal intelligence and institutional accountability, integrating evi
 
 Lab-based technical investigations involving macOS security, forensic artifacts, network traffic, system logs, and incident analysis.
 
+## 🛡️ Cybersecurity Portfolio
+
+A collection of hands-on cybersecurity projects demonstrating practical security assessment, technical analysis, vulnerability research, and professional reporting.
+
+### 🔍 [Web Application Security Assessment](https://github.com/ghostparticle404/web-application-security-assessment)
+
+**Penetration Testing | OWASP WSTG | Burp Suite | Nmap** - Conducted an authorized web application penetration test in a controlled training environment, applying structured reconnaissance, attack surface mapping, HTTP analysis, and targeted security testing.
+
 ---
 
 ## 🎓 PROFESSIONAL DEVELOPMENT & COMMUNITY
