@@ -126,20 +126,6 @@ CNSD develops practical cybersecurity education for legal professionals and admi
 
 Training topics include phishing, ransomware, business email compromise, secure case-file handling, mobile-device security, identity protection, and incident reporting.
 
-### 🧰 Security Technology Ecosystem
-
-| Area | Technologies |
-|---|---|
-| Network security | Firewalla, TP-Link, Wireshark, Nmap |
-| Endpoint protection | SentinelOne, Microsoft Defender |
-| Identity & management | Intune, Entra ID, Microsoft 365 |
-| Monitoring | Wazuh, Elastic, Kibana, Sysmon |
-| Assessment | Nessus, Nmap |
-| Backup & recovery | Acronis, NAS/DAS, hybrid backups |
-| Remote administration | Splashtop |
-
-*The technology ecosystem includes platforms used in technical work and products evaluated for client security architectures.*
-
 `[ SECURITY BY DESIGN ]`
 
 `[ PRACTICAL PROTECTION. DIGITAL RESILIENCE. ]`
