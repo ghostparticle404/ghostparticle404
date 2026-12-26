@@ -117,20 +117,6 @@ CNSD desarrolla educación práctica en ciberseguridad para profesionales del de
 
 Los temas incluyen phishing, ransomware, compromiso del correo empresarial, manejo seguro de expedientes, seguridad de dispositivos móviles, protección de identidades y reporte de incidentes.
 
-### 🧰 Ecosistema Tecnológico de Seguridad
-
-| Área | Tecnologías |
-|---|---|
-| Seguridad de redes | Firewalla, TP-Link, Wireshark, Nmap |
-| Protección de endpoints | SentinelOne, Microsoft Defender |
-| Identidad y administración | Intune, Entra ID, Microsoft 365 |
-| Monitoreo | Wazuh, Elastic, Kibana, Sysmon |
-| Evaluación | Nessus, Nmap |
-| Respaldos y recuperación | Acronis, NAS/DAS, respaldos híbridos |
-| Administración remota | Splashtop |
-
-*El ecosistema tecnológico incluye plataformas utilizadas en el trabajo técnico y productos evaluados para arquitecturas de seguridad de clientes.*
-
 `[ SEGURIDAD DESDE EL DISEÑO ]`
 
 `[ PROTECCIÓN PRÁCTICA. RESILIENCIA DIGITAL. ]`
